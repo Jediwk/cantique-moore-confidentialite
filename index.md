@@ -23,12 +23,7 @@ Vos favoris, vos listes, votre historique et vos réglages restent sur votre té
 
 ## Connexions Internet
 
-L'application fonctionne sans connexion. Quand une connexion est disponible, elle peut :
-
-- vérifier, au plus une fois par jour, si une correction des cantiques est publiée, et la télécharger ;
-- télécharger l'enregistrement d'un cantique quand vous choisissez de l'écouter.
-
-Ces fichiers sont hébergés sur **Google Firebase** (Cloud Storage). Pour vérifier que la demande vient bien de l'application, Firebase App Check utilise le service Play Integrity de Google. Comme pour toute connexion à Internet, Google reçoit l'adresse IP de l'appareil ; l'application ne lui envoie aucune information sur vous. Ces téléchargements ne dépendent pas du réglage « Aider à améliorer l'app ».
+L'application fonctionne entièrement sans connexion : les cantiques sont inclus dans l'application. Les corrections arrivent avec les mises à jour de l'application sur le Play Store. En dehors des envois à Firebase décrits plus haut, elle ne se connecte à aucun serveur.
 
 ## Liens externes
 

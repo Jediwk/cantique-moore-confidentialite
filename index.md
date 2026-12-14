@@ -23,7 +23,12 @@ Vos favoris, vos listes, votre historique et vos réglages restent sur votre té
 
 ## Connexions Internet
 
-L'application fonctionne entièrement sans connexion : les cantiques sont inclus dans l'application. Les corrections arrivent avec les mises à jour de l'application sur le Play Store. En dehors des envois à Firebase décrits plus haut, elle ne se connecte à aucun serveur.
+Les cantiques sont inclus dans l'application, qui fonctionne sans connexion. Quand une connexion est disponible, elle peut :
+
+- vérifier, au plus une fois par jour, la liste des enregistrements disponibles ;
+- télécharger l'enregistrement d'un cantique quand vous choisissez de l'écouter. Il reste ensuite sur votre téléphone.
+
+Ces fichiers sont hébergés sur **Google Firebase** (Firebase Hosting). Comme pour toute connexion à Internet, Google reçoit l'adresse IP de l'appareil ; l'application ne lui envoie aucune information sur vous.
 
 ## Liens externes
 

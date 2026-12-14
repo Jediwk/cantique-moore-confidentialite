@@ -1,6 +1,6 @@
 # Règles de confidentialité — Cantiques Mooré
 
-*Dernière mise à jour : 11 décembre 2026*
+*Dernière mise à jour : 14 décembre 2026*
 
 Cantiques Mooré est développée par Jedidja KABORE.
 
@@ -28,7 +28,7 @@ L'application fonctionne sans connexion. Quand une connexion est disponible, ell
 - vérifier, au plus une fois par jour, si une correction des cantiques est publiée, et la télécharger ;
 - télécharger l'enregistrement d'un cantique quand vous choisissez de l'écouter.
 
-Ces fichiers sont hébergés sur GitHub (GitHub, Inc.). Comme pour toute connexion à un site web, GitHub reçoit l'adresse IP de l'appareil ; l'application ne lui envoie aucune autre information.
+Ces fichiers sont hébergés sur **Google Firebase** (Cloud Storage). Pour vérifier que la demande vient bien de l'application, Firebase App Check utilise le service Play Integrity de Google. Comme pour toute connexion à Internet, Google reçoit l'adresse IP de l'appareil ; l'application ne lui envoie aucune information sur vous. Ces téléchargements ne dépendent pas du réglage « Aider à améliorer l'app ».
 
 ## Liens externes
 
